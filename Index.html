@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prank</title>
+<style>
+body{
+  font-family:Arial;
+  text-align:center;
+  margin-top:40%;
+}
+
+button{
+  padding:15px 30px;
+  font-size:20px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Klik tombol ini</h1>
+
+<button onclick="prank()">Klik</button>
+
+<h2 id="hasil"></h2>
+
+<script>
+function prank(){
+  document.getElementById("hasil").innerHTML = "🖕";
+}
+</script>
+
+</body>
+</html>
